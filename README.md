@@ -11,7 +11,7 @@
 ![Docs](https://img.shields.io/badge/正文-28%20篇%20%2F%20约%2030.9%20万字符-0EA5E9)
 ![Figures](https://img.shields.io/badge/信息图-28%20张-7C3AED)
 
-![从模型调用到上线的六站](assets/figures/fig-1-1.webp)
+![从模型调用到上线的六站](docs/assets/figures/fig-1-1.webp)
 
 这是一本面向 Java 后端开发者的 **AI Agent 系统工程教程**。它不教你训练模型，而是把「模型调用」当成一个真实的外部依赖来设计：有超时、有重试、有结构化校验、有工具权限、有评测、有账本、有部署方案。
 
@@ -50,80 +50,80 @@
 
 ## 目录
 
-完整索引（含每篇内容摘要）见 [知识库索引.md](知识库索引.md)。
+完整索引（含每篇内容摘要）见 [知识库索引.md](docs/知识库索引.md)。
 
 ### 00 · 开始阅读
 
 | 篇目 | 你会得到什么 |
 | --- | --- |
-| [01 导读与学习路线](00-开始阅读/01-导读与学习路线.md) | 读者定位、学完能做到什么、四周学习计划、本地实验环境、术语速查 |
-| [02 框架选型与版本基线](00-开始阅读/02-框架选型与版本基线.md) | 三框架分工与混用边界、BOM 骨架、依赖核对命令、升级陷阱 |
+| [01 导读与学习路线](docs/00-开始阅读/01-导读与学习路线.md) | 读者定位、学完能做到什么、四周学习计划、本地实验环境、术语速查 |
+| [02 框架选型与版本基线](docs/00-开始阅读/02-框架选型与版本基线.md) | 三框架分工与混用边界、BOM 骨架、依赖核对命令、升级陷阱 |
 
 ### 01 · 模型调用与提示
 
 | 篇目 | 你会得到什么 |
 | --- | --- |
-| [01 模型接入与 ChatClient](01-模型调用与提示/01-模型接入与ChatClient.md) | 一次 `call` 的完整生命周期、`CallAdvisor` / `StreamAdvisor` 手写、多模型路由、重试超时与错误分类 |
-| [02 提示模板与结构化输出](01-模型调用与提示/02-提示模板与结构化输出.md) | 提示模板、`validateSchema()` 与 `StructuredOutputValidationAdvisor`、业务校验与降级、10 类坑 |
-| [03 流式输出与 SSE 接口](01-模型调用与提示/03-流式输出与SSE接口.md) | SSE 三层链路、`SseEmitter` 心跳 / 取消 / 清理、WebFlux 版、代理缓冲与断流排查 |
+| [01 模型接入与 ChatClient](docs/01-模型调用与提示/01-模型接入与ChatClient.md) | 一次 `call` 的完整生命周期、`CallAdvisor` / `StreamAdvisor` 手写、多模型路由、重试超时与错误分类 |
+| [02 提示模板与结构化输出](docs/01-模型调用与提示/02-提示模板与结构化输出.md) | 提示模板、`validateSchema()` 与 `StructuredOutputValidationAdvisor`、业务校验与降级、10 类坑 |
+| [03 流式输出与 SSE 接口](docs/01-模型调用与提示/03-流式输出与SSE接口.md) | SSE 三层链路、`SseEmitter` 心跳 / 取消 / 清理、WebFlux 版、代理缓冲与断流排查 |
 
 ### 02 · 工具调用与 MCP
 
 | 篇目 | 你会得到什么 |
 | --- | --- |
-| [01 工具调用与循环控制](02-工具调用与MCP/01-工具调用与循环控制.md) | `@Tool`、Spring AI 2.0.1 `ToolCallLimits`、手写工具循环、异常分类、待确认写操作、`ObservingToolCallback` |
-| [02 MCP 协议与 Java SDK](02-工具调用与MCP/02-MCP协议与Java-SDK.md) | 2026-07-28 无状态规范、Streamable HTTP 请求头、分页与缓存、进度 / 取消、MRTR、错误三层区分 |
-| [03 用 Spring AI 写 MCP 服务端与客户端](02-工具调用与MCP/03-用Spring-AI写MCP服务端与客户端.md) | `@McpTool` 服务端、stdio / Streamable HTTP、WebMvc vs WebFlux、客户端与工具过滤、契约测试 |
-| [04 LangChain4j 与 AgentScope 接入 MCP](02-工具调用与MCP/04-LangChain4j与AgentScope接入MCP.md) | 同一台 MCP 服务在三套框架里的接入方式与行为一致性验证 |
-| [05 MCP 深入：原生 Java SDK 与协议细节](02-工具调用与MCP/05-MCP深入：原生Java-SDK与协议细节.md) | 动态工具注册、Resources / Prompts、结构化结果、进度与取消、不用 starter 手工装配 |
-| [06 MCP 生产实践：鉴权、多服务治理与排错](02-工具调用与MCP/06-MCP生产实践：鉴权、多服务治理与排错.md) | Spring Security OAuth2 资源服务器、工具清单哈希漂移监控、超时与舱壁、五个高频排错 |
+| [01 工具调用与循环控制](docs/02-工具调用与MCP/01-工具调用与循环控制.md) | `@Tool`、Spring AI 2.0.1 `ToolCallLimits`、手写工具循环、异常分类、待确认写操作、`ObservingToolCallback` |
+| [02 MCP 协议与 Java SDK](docs/02-工具调用与MCP/02-MCP协议与Java-SDK.md) | 2026-07-28 无状态规范、Streamable HTTP 请求头、分页与缓存、进度 / 取消、MRTR、错误三层区分 |
+| [03 用 Spring AI 写 MCP 服务端与客户端](docs/02-工具调用与MCP/03-用Spring-AI写MCP服务端与客户端.md) | `@McpTool` 服务端、stdio / Streamable HTTP、WebMvc vs WebFlux、客户端与工具过滤、契约测试 |
+| [04 LangChain4j 与 AgentScope 接入 MCP](docs/02-工具调用与MCP/04-LangChain4j与AgentScope接入MCP.md) | 同一台 MCP 服务在三套框架里的接入方式与行为一致性验证 |
+| [05 MCP 深入：原生 Java SDK 与协议细节](docs/02-工具调用与MCP/05-MCP深入：原生Java-SDK与协议细节.md) | 动态工具注册、Resources / Prompts、结构化结果、进度与取消、不用 starter 手工装配 |
+| [06 MCP 生产实践：鉴权、多服务治理与排错](docs/02-工具调用与MCP/06-MCP生产实践：鉴权、多服务治理与排错.md) | Spring Security OAuth2 资源服务器、工具清单哈希漂移监控、超时与舱壁、五个高频排错 |
 
 ### 03 · RAG 与会话记忆
 
 | 篇目 | 你会得到什么 |
 | --- | --- |
-| [01 RAG 工程流水线](03-RAG与会话记忆/01-RAG工程流水线.md) | 逐环失败归因、切分与元数据、幂等 ingest、过滤检索、引用校验、拒答阈值、Hit@K / MRR 评测 |
-| [02 pgvector 向量检索实战](03-RAG与会话记忆/02-pgvector向量检索实战.md) | 两种落地路线（托管表 / 自建 `doc_chunk`）、HNSW 参数、RRF 混合检索 SQL、版本重建、Testcontainers 测试 |
-| [03 会话记忆与上下文工程](03-RAG与会话记忆/03-会话记忆与上下文工程.md) | 窗口与持久化记忆、`ContextBudget` 预算执行器、结构化摘要、会话隔离、记忆注入防护 |
+| [01 RAG 工程流水线](docs/03-RAG与会话记忆/01-RAG工程流水线.md) | 逐环失败归因、切分与元数据、幂等 ingest、过滤检索、引用校验、拒答阈值、Hit@K / MRR 评测 |
+| [02 pgvector 向量检索实战](docs/03-RAG与会话记忆/02-pgvector向量检索实战.md) | 两种落地路线（托管表 / 自建 `doc_chunk`）、HNSW 参数、RRF 混合检索 SQL、版本重建、Testcontainers 测试 |
+| [03 会话记忆与上下文工程](docs/03-RAG与会话记忆/03-会话记忆与上下文工程.md) | 窗口与持久化记忆、`ContextBudget` 预算执行器、结构化摘要、会话隔离、记忆注入防护 |
 
 ### 04 · LangChain4j 实战
 
 | 篇目 | 你会得到什么 |
 | --- | --- |
-| [01 AiServices 与注解式 Agent](04-LangChain4j实战/01-AiServices与注解式Agent.md) | JDK 代理执行流程、完整 `OrderTools` + 接口 + 装配 + Controller、返回类型、四层测试 |
-| [02 LangChain4j 的 RAG 与 Agentic 编排](04-LangChain4j实战/02-LangChain4j的RAG与Agentic编排.md) | 带降级的 `HybridContentRetriever`、多租户过滤、检索组件取舍、纯 Java 编排骨架 |
+| [01 AiServices 与注解式 Agent](docs/04-LangChain4j实战/01-AiServices与注解式Agent.md) | JDK 代理执行流程、完整 `OrderTools` + 接口 + 装配 + Controller、返回类型、四层测试 |
+| [02 LangChain4j 的 RAG 与 Agentic 编排](docs/04-LangChain4j实战/02-LangChain4j的RAG与Agentic编排.md) | 带降级的 `HybridContentRetriever`、多租户过滤、检索组件取舍、纯 Java 编排骨架 |
 
 ### 05 · AgentScope Java
 
 | 篇目 | 你会得到什么 |
 | --- | --- |
-| [01 ReActAgent 与 HarnessAgent](05-AgentScope-Java/01-ReActAgent与HarnessAgent.md) | ReAct 循环逐步解释、Spring Boot 装配、工具设计、Harness 能力对照、`ASK` 人工确认端到端 |
-| [02 Subagent 编排与多智能体](05-AgentScope-Java/02-Subagent编排与多智能体.md) | 能力边界裁剪、上下文隔离、递归与预算三道闸、同步 / 异步委派 |
+| [01 ReActAgent 与 HarnessAgent](docs/05-AgentScope-Java/01-ReActAgent与HarnessAgent.md) | ReAct 循环逐步解释、Spring Boot 装配、工具设计、Harness 能力对照、`ASK` 人工确认端到端 |
+| [02 Subagent 编排与多智能体](docs/05-AgentScope-Java/02-Subagent编排与多智能体.md) | 能力边界裁剪、上下文隔离、递归与预算三道闸、同步 / 异步委派 |
 
 ### 06 · 生产化
 
 | 篇目 | 你会得到什么 |
 | --- | --- |
-| [01 评测与回归测试](06-生产化/01-评测与回归测试.md) | 参数化黄金集、录制回放、混淆矩阵与分层指标、LLM 评审偏差、CI 门禁 |
-| [02 可观测性与成本控制](06-生产化/02-可观测性与成本控制.md) | 业务标签规范、指标与直方图分桶、成本账本与幂等记账、预算闸、缓存四类 |
-| [03 安全与权限](06-生产化/03-安全与权限.md) | 同步 / 流式双链护栏、OWASP LLM Top 10 对照、SSRF 与工具滥用、多租户隔离、应急流程 |
-| [04 Spring Boot 集成与部署](06-生产化/04-SpringBoot集成与部署.md) | Controller → Service → 异常处理全链路、超时与熔断、配置组织、容量规划 |
+| [01 评测与回归测试](docs/06-生产化/01-评测与回归测试.md) | 参数化黄金集、录制回放、混淆矩阵与分层指标、LLM 评审偏差、CI 门禁 |
+| [02 可观测性与成本控制](docs/06-生产化/02-可观测性与成本控制.md) | 业务标签规范、指标与直方图分桶、成本账本与幂等记账、预算闸、缓存四类 |
+| [03 安全与权限](docs/06-生产化/03-安全与权限.md) | 同步 / 流式双链护栏、OWASP LLM Top 10 对照、SSRF 与工具滥用、多租户隔离、应急流程 |
+| [04 Spring Boot 集成与部署](docs/06-生产化/04-SpringBoot集成与部署.md) | Controller → Service → 异常处理全链路、超时与熔断、配置组织、容量规划 |
 
 ### 07 · 实战与速查
 
 | 篇目 | 你会得到什么 |
 | --- | --- |
-| [01 实战：智能工单助手](07-实战与速查/01-实战-智能工单助手.md) | 8 步搭建顺序、表结构与待确认状态机、`ChatClient` 完整装配、端到端时序、七层测试矩阵 |
-| [02 故障排查与速查](07-实战与速查/02-故障排查与速查.md) | 启动 / 模型 / 结构化 / 工具 / MCP 排错表、五个抓现场手段、日志开关与命令速查 |
+| [01 实战：智能工单助手](docs/07-实战与速查/01-实战-智能工单助手.md) | 8 步搭建顺序、表结构与待确认状态机、`ChatClient` 完整装配、端到端时序、七层测试矩阵 |
+| [02 故障排查与速查](docs/07-实战与速查/02-故障排查与速查.md) | 启动 / 模型 / 结构化 / 工具 / MCP 排错表、五个抓现场手段、日志开关与命令速查 |
 
 ### 08 · 生态与扩展
 
 | 篇目 | 你会得到什么 |
 | --- | --- |
-| [01 Agent Skills：SKILL.md 规范与编写方法](08-生态与扩展/01-Agent-Skills：SKILL.md规范与编写方法.md) | 渐进式披露、frontmatter 规则、带脚本的完整示例、触发测试与安全攻击面 |
-| [02 在 Java Agent 中落地 Skills](08-生态与扩展/02-在Java-Agent中落地Skills.md) | 自实现 `SkillRegistry`、`loadSkill` / `readSkillFile`、防目录穿越、脚本白名单执行、监控 |
-| [03 插件体系：把 Skills、工具与 MCP 打包分发](08-生态与扩展/03-插件体系：把Skills、工具与MCP打包分发.md) | 插件清单、Java SPI 与 `PluginClassLoader` 隔离、安装回滚、权限声明、插件测试 |
-| [04 选型清单：MCP Server、Skills 与插件怎么挑](08-生态与扩展/04-选型清单：MCP-Server、Skills与插件.md) | 能力分类清单、验收四问、三套起步配置、度量与淘汰、自建还是用现成 |
+| [01 Agent Skills：SKILL.md 规范与编写方法](docs/08-生态与扩展/01-Agent-Skills：SKILL.md规范与编写方法.md) | 渐进式披露、frontmatter 规则、带脚本的完整示例、触发测试与安全攻击面 |
+| [02 在 Java Agent 中落地 Skills](docs/08-生态与扩展/02-在Java-Agent中落地Skills.md) | 自实现 `SkillRegistry`、`loadSkill` / `readSkillFile`、防目录穿越、脚本白名单执行、监控 |
+| [03 插件体系：把 Skills、工具与 MCP 打包分发](docs/08-生态与扩展/03-插件体系：把Skills、工具与MCP打包分发.md) | 插件清单、Java SPI 与 `PluginClassLoader` 隔离、安装回滚、权限声明、插件测试 |
+| [04 选型清单：MCP Server、Skills 与插件怎么挑](docs/08-生态与扩展/04-选型清单：MCP-Server、Skills与插件.md) | 能力分类清单、验收四问、三套起步配置、度量与淘汰、自建还是用现成 |
 
 ## 学习路线
 
@@ -144,7 +144,7 @@
 
 1. **第一遍**：读「为什么需要它」「核心原理」和代码，把示例改一个参数跑通。
 2. **第二遍**：只看「常见坑点」和「小结」，对照自己的项目做检查。
-3. **不要跳过的三篇**：[流式输出与 SSE](01-模型调用与提示/03-流式输出与SSE接口.md)、[用 Spring AI 写 MCP 服务端与客户端](02-工具调用与MCP/03-用Spring-AI写MCP服务端与客户端.md)、[评测与回归测试](06-生产化/01-评测与回归测试.md)。这三篇决定你的 Agent 是「演示」还是「产品」。
+3. **不要跳过的三篇**：[流式输出与 SSE](docs/01-模型调用与提示/03-流式输出与SSE接口.md)、[用 Spring AI 写 MCP 服务端与客户端](docs/02-工具调用与MCP/03-用Spring-AI写MCP服务端与客户端.md)、[评测与回归测试](docs/06-生产化/01-评测与回归测试.md)。这三篇决定你的 Agent 是「演示」还是「产品」。
 
 每篇的结构固定：**一句话定位 → 为什么需要它 → 核心原理 → 代码与实战 → 常见坑点 → 小结**；正文不设「参考资料」章节，需要延伸时直接看代码注释与各框架官方文档。
 
@@ -153,18 +153,19 @@
 ```text
 .
 ├── README.md
-├── 知识库索引.md
-├── 00-开始阅读/
-├── 01-模型调用与提示/
-├── 02-工具调用与MCP/
-├── 03-RAG与会话记忆/
-├── 04-LangChain4j实战/
-├── 05-AgentScope-Java/
-├── 06-生产化/
-├── 07-实战与速查/
-├── 08-生态与扩展/
-└── assets/
-    └── figures/          # 28 张信息图（fig-板块-序号.webp）
+└── docs/
+    ├── 知识库索引.md
+    ├── 00-开始阅读/
+    ├── 01-模型调用与提示/
+    ├── 02-工具调用与MCP/
+    ├── 03-RAG与会话记忆/
+    ├── 04-LangChain4j实战/
+    ├── 05-AgentScope-Java/
+    ├── 06-生产化/
+    ├── 07-实战与速查/
+    ├── 08-生态与扩展/
+    └── assets/
+        └── figures/          # 28 张信息图（fig-板块-序号.webp）
 ```
 
 ## 适合谁
@@ -183,4 +184,4 @@
 
 ---
 
-如果这个仓库对你有帮助，欢迎分享给身边的 Java 同学。下一站：打开 [知识库索引](知识库索引.md) 或从 [01 导读与学习路线](00-开始阅读/01-导读与学习路线.md) 开始。
+如果这个仓库对你有帮助，欢迎分享给身边的 Java 同学。下一站：打开 [知识库索引](docs/知识库索引.md) 或从 [01 导读与学习路线](docs/00-开始阅读/01-导读与学习路线.md) 开始。
